@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "OctoPrint-M117PopUp"
-version = "0.6.4"
+version = "0.6.5"
 description = "Simple plugin that sends M117 messages in gcode to the web interface."
 authors = [
     { name = "jneilliii", email = "jneilliii+octoprint@gmail.com" },
